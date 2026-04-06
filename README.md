@@ -13,5 +13,5 @@ A curated collection of plugins for [Claude Code](https://docs.anthropic.com/en/
 ## Installation
 
 ```bash
-claude plugin install sandy-plugins
+claude marketplace add rappdw/sandy-plugins
 ```
