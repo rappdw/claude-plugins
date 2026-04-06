@@ -9,16 +9,22 @@
   },
   "plugins": [
     {
-      "name": "synthkit",
-      "source": { "source": "github", "repo": "rappdw/synthkit" },
-      "description": "Document synthesis toolkit — guided exploration, markdown to PDF/DOCX/HTML/email",
-      "keywords": ["documents", "pdf", "docx", "markdown", "synthesis"]
+      "name": "thinkkit",
+      "source": { "source": "github", "repo": "rappdw/thinkkit" },
+      "description": "Thinking tools for AI — structured exploration, strategic debate, CISO review, discovery scaffolding, codebase mapping, specification generation, and meeting notes",
+      "keywords": ["thinking", "exploration", "discovery", "strategy", "specification"]
     },
     {
-      "name": "ait",
-      "source": { "source": "github", "repo": "rappdw/ait" },
-      "description": "Personal AI team and knowledge base — specialized agents, dynamic hiring, and searchable information repository",
-      "keywords": ["team", "agents", "knowledge-base", "workflow-automation", "collaboration"]
+      "name": "synthdata",
+      "source": { "source": "github", "repo": "rappdw/synthdata" },
+      "description": "General-purpose synthetic data toolkit — generate, extract, extend, and anonymize tabular datasets across domains",
+      "keywords": ["synthetic-data", "test-data", "data-generation", "faker", "schema"]
+    },
+    {
+      "name": "pka-skills",
+      "source": { "source": "github", "repo": "rappdw/pka-skills" },
+      "description": "Personal Knowledge Assistance — four skills that turn any folder into a local, AI-powered knowledge system",
+      "keywords": ["knowledge-base", "notes", "personal-knowledge", "obsidian", "notion"]
     }
   ]
 }

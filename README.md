@@ -6,8 +6,9 @@ A curated collection of plugins for [Claude Code](https://docs.anthropic.com/en/
 
 | Plugin | Description |
 |--------|-------------|
-| [synthkit](https://github.com/rappdw/synthkit) | Document synthesis toolkit — guided exploration, markdown to PDF/DOCX/HTML/email |
-| [ait](https://github.com/rappdw/ait) | Personal AI team and knowledge base — specialized agents, dynamic hiring, and searchable information repository |
+| [thinkkit](https://github.com/rappdw/thinkkit) | Thinking tools for AI — structured exploration, strategic debate, CISO review, discovery scaffolding, codebase mapping, specification generation, and meeting notes |
+| [synthdata](https://github.com/rappdw/synthdata) | General-purpose synthetic data toolkit — generate, extract, extend, and anonymize tabular datasets across domains |
+| [pka-skills](https://github.com/rappdw/pka-skills) | Personal Knowledge Assistance — four skills that turn any folder into a local, AI-powered knowledge system |
 
 ## Installation
 
