@@ -24,6 +24,12 @@
       "source": { "source": "github", "repo": "rappdw/pka-skills" },
       "description": "Personal Knowledge Assistance — four skills that turn any folder into a local, AI-powered knowledge system",
       "keywords": ["knowledge-base", "notes", "personal-knowledge", "obsidian", "notion"]
+    },
+    {
+      "name": "agent-skills",
+      "source": { "source": "github", "repo": "addyosmani/agent-skills" },
+      "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship",
+      "keywords": ["engineering", "software-development", "skills", "spec", "review"]
     }
   ]
 }
