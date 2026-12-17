@@ -30,6 +30,12 @@
       "source": { "source": "github", "repo": "addyosmani/agent-skills" },
       "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship",
       "keywords": ["engineering", "software-development", "skills", "spec", "review"]
+    },
+    {
+      "name": "step-loop",
+      "source": { "source": "github", "repo": "rappdw/step-loop" },
+      "description": "An opt-in plan, implement, verify build loop: a planner, an implementer and a read-only verifier take each step of PLAN.md to a pull request merged into an integration branch on green CI.",
+      "keywords": ["build-loop", "agents", "planning", "verification", "pull-requests"]
     }
   ]
 }
